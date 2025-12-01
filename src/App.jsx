@@ -40,7 +40,6 @@ export default function App() {
 
   // Decrement Item
   const decrement = (id) => {
-    console.log(id);
 
     setCart((prev) =>
       prev.map((item) =>
